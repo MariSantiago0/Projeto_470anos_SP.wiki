@@ -14,7 +14,7 @@ Amigo do Jorge. É a personificação da timmidez, é quieto, desastrado e intro
 
 Colega do Joaquim e Jorge. Trabalha em uma empresa de contabilidade GF(Gerenciamento Federal), é compreensível e educada. 
 
-- Bruna (Cobra Coral)
+- Bruna (Cobra Falsa Coral)
 
 É delegada. Manipuladora e carismática.
 
