@@ -10,7 +10,7 @@ O melhor amigo da Larissa que teve um brusco fim. Conheceu a sua melhor amiga na
 
 Amigo do Jorge. É a personificação da timmidez, é quieto, desastrado e introvertido. 
 
-- Jade(Rã de Vidro)
+- Jade (Rã de Vidro)
 
 Colega do Joaquim e Jorge. Trabalha em uma empresa de contabilidade GF(Gerenciamento Federal), é compreensível e educada. 
 
