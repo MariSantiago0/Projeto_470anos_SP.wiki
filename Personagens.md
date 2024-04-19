@@ -1,0 +1,8 @@
+ # Personagens envolvidos ( apenas descrição)
+- Larissa (Onça pintada)
+- Jorge (Teiú)
+- Joaquin (Sabiá)
+- Jade(Rã de Vidro)
+- Fátima (Cobra Coral)
+- Bagre (Policiais)
+- Garça (Kleber)
