@@ -28,7 +28,7 @@ Ao final da batalha, quando o jogador ganhar, a rã contará um segredo que muda
 ## FASE 5: DELEGACIA
 - Chegando na delegacia, Larissa procura desesperadamente por sua “amiga” Fátima, quando elas se encontram, Fátima explica o porque, alegando que era líder de uma quadrilha que por acaso, jorge atuava como um dos integrantes, porém, Jorge queria mudar de vida saindo desse mundo, e por ele ser uma peça fundamental para a quadrilha, Fátima não poderia deixar que ele saísse, logo ela o matou, a por sua vez, enfureceu se e entrou em batalha contra a cobra.
 
- ### - Personagens envolvidos ( apenas descrição)
+ ## Personagens envolvidos ( apenas descrição)
 - Larissa (Onça pintada)
 - Jorge (Teiú)
 - Joaquin (Sabiá)
