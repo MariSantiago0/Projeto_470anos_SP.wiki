@@ -1,8 +1,27 @@
- # Personagens envolvidos ( apenas descrição)
+ # Personagens envolvidos (apenas descrição)
 - Larissa (Onça pintada)
+
+A protagonista do jogo. Larissa é bem expressiva, extrovertida e empática. Pratica capoeira desde os seus 6 anos; possuindo desde então a faixa verde e amarela(intermediária), e por tal mereto é personificada de maneira confiante e posturada. 
 - Jorge (Teiú)
-- Joaquin (Sabiá)
+
+O melhor amigo da Larissa que teve um brusco fim. Conheceu a sua melhor amiga nas aulas de capoeira e desde então eram amigos inseparáveis. Assim como Larissa é expressivo e extrovertido.
+
+- Joaquim (Sabiá)
+
+Amigo do Jorge. É a personificação da timmidez, é quieto, desastrado e introvertido. 
+
 - Jade(Rã de Vidro)
-- Fátima (Cobra Coral)
+
+Colega do Joaquim e Jorge. Trabalha em uma empresa de contabilidade GF(Gerenciamento Federal), é compreensível e educada. 
+
+- Bruna (Cobra Coral)
+
+É delegada. Manipuladora e carismática.
+
 - Bagre (Policiais)
+
+Policiais da delegacia. Brutos e intimidadores.
+
 - Garça (Kleber)
+
+Ajuda a Larissa na fase 2. 
