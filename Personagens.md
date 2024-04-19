@@ -18,7 +18,7 @@ Colega do Joaquim e Jorge. Trabalha em uma empresa de contabilidade GF(Gerenciam
 
 É delegada. Manipuladora e carismática.
 
-- Bagre (Policiais)
+- Bagres Africanos (Policiais)
 
 Policiais da delegacia. Brutos e intimidadores.
 
