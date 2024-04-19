@@ -19,7 +19,7 @@ Após o jogador identificar a rã certa, Larissa tem uma conversa com a rã, ini
 
 ## FASE 4: MUSEU DO IPIRANGA
 - Chegando lá, a rã nos leva até um sala grande e misteriosa, e quando entramos, ela fecha a porta com força, e vem em nossa direção querendo nos matar, assim as duas entram em confronto dentro da sala.
-Ao final da batalha, quando o jogador ganhar, a rã contará um segredo que mudará toda a investigação, pois ela participou apenas como uma peça para todo um plano bolado pela Cobra Coral (sua amiga).
+Ao final da batalha, quando o jogador ganhar, a rã contará um segredo que mudará toda a investigação, pois ela participou apenas como uma peça para todo um plano bolado pela Cobra Coral (sua amiga, Bruna).
 
 ## FASE 5: DELEGACIA
-- Chegando na delegacia, Larissa procura desesperadamente por sua “amiga” Fátima, quando elas se encontram, Fátima explica o porque, alegando que era líder de uma quadrilha que por acaso, jorge atuava como um dos integrantes, porém, Jorge queria mudar de vida saindo desse mundo, e por ele ser uma peça fundamental para a quadrilha, Fátima não poderia deixar que ele saísse, logo ela o matou, a por sua vez, enfureceu se e entrou em batalha contra a cobra.
+- Chegando na delegacia, Larissa procura desesperadamente por sua “amiga” Bruna, quando elas se encontram, Bruna explica o porque, alegando que era líder de uma quadrilha que por acaso, jorge atuava como um dos integrantes, porém, Jorge queria mudar de vida saindo desse mundo, e por ele ser uma peça fundamental para a quadrilha, Bruna não poderia deixar que ele saísse, logo ela o matou, a por sua vez, enfureceu se e entrou em batalha contra a cobra.
