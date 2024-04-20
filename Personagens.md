@@ -24,4 +24,4 @@ Policiais da delegacia. Brutos e intimidadores.
 
 - Garça (Kleber)
 
-Ajuda a Larissa na fase 2. 
+Ajuda a Larissa na fase 2. Simpático e amigável.
