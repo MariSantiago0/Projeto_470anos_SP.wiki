@@ -4,7 +4,7 @@
 A protagonista do jogo. Larissa é bem expressiva, extrovertida e empática. Pratica capoeira desde os seus 6 anos; possuindo desde então a faixa verde e amarela(intermediária), e por tal mereto é personificada de maneira confiante e posturada. 
 - Jorge (Teiú)
 
-O melhor amigo da Larissa que teve um brusco fim. Conheceu a sua melhor amiga nas aulas de capoeira e desde então eram amigos inseparáveis. Assim como Larissa é expressivo e extrovertido.
+O melhor amigo da Larissa que teve um brusco fim. Conheceu a sua melhor amiga nas aulas de capoeira e desde então eram amigos inseparáveis. Assim como Larissa é expressivo e extrovertido. 
 
 - Joaquim (Sabiá)
 
