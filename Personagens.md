@@ -1,4 +1,4 @@
- # Personagens envolvidos (apenas descrição)
+ # Personagens envolvidos e suas Paletas de Cores (apenas descrição)
 ## Larissa (Onça pintada)
 - A protagonista do jogo. Larissa é bem expressiva, extrovertida e empática. Pratica capoeira desde os seus 6 anos; possuindo desde então a faixa verde e amarela(intermediária), e por tal mereto é personificada de maneira confiante e posturada. 
 
