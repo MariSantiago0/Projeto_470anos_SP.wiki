@@ -1,4 +1,4 @@
-
+# FASES E CENÁRIOS
 ## FASE 1: CALÇADÃO DE OSASCO
 - Bom, o jogo começa com o Teiú/Jorge andando no Calçadão de Osasco. Ele fica com muita fome e vai comer um dogão. Após algumas horas ele morre de intoxicação alimentar, indignada, Onça Pintada/Larissa (sua melhor amiga) decide então investigar sua morte.
 Ao início do Jogo, depois que a cut scene fecha, Larissa (o jogador), começa a andar pelo cenário em direção da cena do crime, ao chegar lá, os policiais entregam na foto à ela, sobre o ocorrido, e ao observar a foto, podemos ver Jorge morto no chão, seu melhor amigo chorando ao lado e de fundo os olhos de uma rã, porém no canto da foto que o policial entregou, tem uma gosma (muco), deixando a entender seu novo objetivo.
