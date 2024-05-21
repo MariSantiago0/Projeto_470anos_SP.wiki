@@ -37,6 +37,13 @@ Após o jogador identificar a rã certa, Larissa tem uma conversa com a rã, ini
 - Ao chegarmos àquele local, a rã nos conduz a uma ampla e enigmática sala. Assim que entramos, ela fecha a porta com determinação, desafiando Larissa a decifrar um quebra-cabeça. A missão consiste em encontrar a espada que falta na estátua de dom Pedro I e colocá-la no local correto. Somente assim a porta se abrirá.
 Desvendando o enigma, Larissa consegue fugir da sala e, seguindo as pistas deixadas por Jade, ela adentra em outro ambiente onde as encontra conversando com Bruna. Assim que Bruna se retira, Larissa entra na sala e inicia um confronto com Jade.
 Após a briga, Jade afirma que a verdadeira responsável é a Cobra, que já estava fugindo. Com isso, Lari corre atrás dela e, durante a perseguição, Bruna joga objetos em Larissa. Ao final, Bruna se choca contra uma parede e Lari chama a polícia para levá-la à delegacia.
+#### JOGABILIDADE
+- Lari que foi trancada em uma sala, vê uma estátua de Dom Pedro I e, ao interagir com ela, aparece um texto:
+"Às margens do Rio Ipiranga, Dom Pedro I levantou sua ESPADA e proclamou 'Independência ou morte!', abrindo diversas PORTAS para o desenvolvimento do Brasil." ela percebe que a estátua está sem a espada, e pensa: "Preciso encontrar a espada para abrir a porta e sair daqui."
+Lari começa a busca pela espada, a sala possui muitas obras, cada uma com uma pequena história que contém pistas sobre onde a espada está escondida. O jogador deve ler os textos e prestar atenção nas pistas.
+Seguindo as pistas, Lari encontra uma chave que abre uma porta nos fundos da sala, onde, ela encontra a espada, ao devolver a espada no seu devido lugar, a porta se abre e ela está livre para continuar sua busca pela Jade.
+#### AMBIENTAÇÃO
+- 
 
 ## FASE 5: DELEGACIA
 - Ao chegar à delegacia, Bruna explicou que era a líder de um grupo criminoso que Jorge estava investigando devido à perda de um familiar. Ele estava se aproximando demais das atividades da quadrilha INVERTEBRADOS, então Bruna optou por eliminar a ameaça, decidindo matá-lo.
