@@ -43,7 +43,9 @@ Após a briga, Jade afirma que a verdadeira responsável é a Cobra, que já est
 Lari começa a busca pela espada, a sala possui muitas obras, cada uma com uma pequena história que contém pistas sobre onde a espada está escondida. O jogador deve ler os textos e prestar atenção nas pistas.
 Seguindo as pistas, Lari encontra uma chave que abre uma porta nos fundos da sala, onde, ela encontra a espada, ao devolver a espada no seu devido lugar, a porta se abre e ela está livre para continuar sua busca pela Jade.
 #### AMBIENTAÇÃO
-- 
+- A fase teria uma paleta de cores com diversos tons de marrom, branco e preto, trazendo um senso de paz e calmaria, como uma memória.
+A música seria calma, como uma brisa antes da tempestade, ajudando os jogadores a se concentrarem no puzzle.
+A fase seria meio vazia, mas com muito conteúdo com diversas pinturas, estátuas e objetos, cheios de história, espalhados pelas salas.
 
 ## FASE 5: DELEGACIA
 - Ao chegar à delegacia, Bruna explicou que era a líder de um grupo criminoso que Jorge estava investigando devido à perda de um familiar. Ele estava se aproximando demais das atividades da quadrilha INVERTEBRADOS, então Bruna optou por eliminar a ameaça, decidindo matá-lo.
