@@ -12,7 +12,7 @@
 - Colega do Joaquim e Jorge. Trabalha em uma empresa de contabilidade GF(Gerenciamento Federal), é mesquinha e fechada. Ela está sempre usando roupas mais formais, com tons de cinza e marrom, o que acaba transmitindo seriedade e autoridade. 
 
 ## Bruna (Cobra Falsa Coral)
-- É delegada, manipuladora e carismática, ex melhor amiga da Larissa que se fez muito presente em seu passado, mas agora, passado é passado. Bruna possui uma paleta de cores interessante, todos os tons são intensos e origionalidade.
+- É delegada, manipuladora e carismática, ex melhor amiga da Larissa que se fez muito presente em seu passado, mas agora, passado é passado. Bruna possui uma paleta de cores interessante, todos os tons são intensos e chamativas.
 
 ## Bagres Africanos (Policiais)
 - Policiais da delegacia. Brutos, intimidadores e arrogantes. São assumidos por um corpo robótico e forte. Seus tons são acizentados e pretos para transparecer autoridade e formalidade.
