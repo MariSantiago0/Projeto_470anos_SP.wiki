@@ -10,7 +10,7 @@ Ao chegar no escritório, deparou-se com um convite para o Teatro Municipal para
 - A primeira etapa que o jogador terá que passar é a corrida de parkour, onde irá seguir os mucos da rã, com intuito de poder questionar o seu envolvimento com Jorge. Nessa corrida o jogador terá 5 vidas, se ele perder todas o jogo zera e ele terá que reiniciar a partida. Depois que seguir até o muco final, encontrará um beco de uma empresa, escutará batidas que indicaram a senha para entrar na empresa pela porta de funcionários que está no beco.
 #### AMBIENTAÇÃO
 - Essa parte do jogo é bem corrida e serve como uma introdução para o jogador. Não é um cenário muito dark mas sim leve e espontâneo.
-<img src="img/Fase-1.jpg" />
+![fase1](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-1.jpeg?raw=true)
 
 ## FASE 2: RODOVIÁRIA DE OSASCO
 - No terminal a Larissa vai pegar seu bilhete, porém não o encontra, ela terá que bolar um jeito de pegar o trem sem seu bilhete. 
@@ -21,7 +21,7 @@ Chegando na estação, o jogador terá que passar pela catraca no modo stealth, 
 #### AMBIENTAÇÃO
 -  A ambientação é sombria, contendo diversas cores mortas que remetem os terminais em cidades, com uma combinação de luzes e escuridão. O som ambiente inclui o ruído dos trens, vozes distantes e sons de passos nos corredores. A música é tensa, com batidas baixas e sons de suspense que aumentam à medida que o personagem se aproxima de um guarda.
  Esses fatores acabam criando um sentimento de tensão nos jogadores.
-
+![fase2](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-2.jpeg?raw=true)
 
 ## FASE 3: TEATRO DE SÃO PAULO
 - Chegando no Teatro, o jogador terá que procurar pela rã, porém o show tem 5 rãs iguais, com medo elas começam a fugir pelo Teatro. A missão do jogador é encontrar Jade, a rã original a única que tem muco.
@@ -33,6 +33,7 @@ Após o jogador identificar a rã certa, Larissa tem uma conversa com a rã, ini
  Só que é preciso do poder de visão do Kleber(garça) para achar a correta.
 #### AMBIENTAÇÃO
 -  O cenário terá cores vivas e coloridas demonstrando um teatro. O som ambiente será um instrumental.
+![fase3](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-3.jpeg?raw=true)
 
 ## FASE 4: MUSEU DO IPIRANGA
 - Ao chegarmos àquele local, a rã nos conduz a uma ampla e enigmática sala. Assim que entramos, ela fecha a porta com determinação, desafiando Larissa a decifrar um quebra-cabeça. A missão consiste em encontrar a espada que falta na estátua de dom Pedro I e colocá-la no local correto. Somente assim a porta se abrirá.
@@ -47,6 +48,7 @@ Seguindo as pistas, Lari encontra uma chave que abre uma porta nos fundos da sal
 - A fase teria uma paleta de cores com diversos tons de marrom, branco e preto, trazendo um senso de paz e calmaria, como uma memória.
 A música seria calma, como uma brisa antes da tempestade, ajudando os jogadores a se concentrarem no puzzle.
 A fase seria meio vazia, mas com muito conteúdo com diversas pinturas, estátuas e objetos, cheios de história, espalhados pelas salas.
+![fase4](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-4.jpeg?raw=true)
 
 ## FASE 5: DELEGACIA
 - Ao chegar à delegacia, Bruna explicou que era a líder de um grupo criminoso que Jorge estava investigando devido à perda de um familiar. Ele estava se aproximando demais das atividades da quadrilha INVERTEBRADOS, então Bruna optou por eliminar a ameaça, decidindo matá-lo.
@@ -56,3 +58,4 @@ Mais tarde, ocorreu um evento no calçadão, onde o prefeito Ricardo Gavião hom
 - 
 #### AMBIENTAÇÃO
 - 
+![fase5](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-5.jpeg?raw=true)
