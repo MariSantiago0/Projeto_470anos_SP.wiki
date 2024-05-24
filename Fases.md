@@ -10,6 +10,7 @@ Ao chegar no escritório, deparou-se com um convite para o Teatro Municipal para
 - A primeira etapa que o jogador terá que passar é a corrida de parkour, onde irá seguir os mucos da rã, com intuito de poder questionar o seu envolvimento com Jorge. Nessa corrida o jogador terá 5 vidas, se ele perder todas o jogo zera e ele terá que reiniciar a partida. Depois que seguir até o muco final, encontrará um beco de uma empresa, escutará batidas que indicaram a senha para entrar na empresa pela porta de funcionários que está no beco.
 #### AMBIENTAÇÃO
 - Essa parte do jogo é bem corrida e serve como uma introdução para o jogador. Não é um cenário muito dark mas sim leve e espontâneo.
+<img src="img/Fase-1.jpeg"/>
 
 ## FASE 2: RODOVIÁRIA DE OSASCO
 - No terminal a Larissa vai pegar seu bilhete, porém não o encontra, ela terá que bolar um jeito de pegar o trem sem seu bilhete. 
