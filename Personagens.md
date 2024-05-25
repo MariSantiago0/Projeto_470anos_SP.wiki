@@ -24,3 +24,4 @@
 ## ESBOÇO
 ![personagens](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/personagens.jpeg?raw=true)
 ## DIGITAL 
+![digital](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/digital.png?raw=true)
