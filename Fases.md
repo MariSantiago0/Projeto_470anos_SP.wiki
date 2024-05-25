@@ -55,8 +55,6 @@ A fase seria meio vazia, mas com muito conteúdo com diversas pinturas, estátua
 - Ao chegar à delegacia, Bruna explicou que era a líder de um grupo criminoso que Jorge estava investigando devido à perda de um familiar. Ele estava se aproximando demais das atividades da quadrilha INVERTEBRADOS, então Bruna optou por eliminar a ameaça, decidindo matá-lo.
 Depois de Lari confessar, ela recebe um caderno dentro de um saco ziplock. O caderno pertencia a Jorge e continha muitas informações sobre animais sem esqueleto, e na última página havia um lembrete para "CONTAR TUDO PARA LARISSA E JOAQUIM", o que trouxe uma sensação de alívio para Lari, por saber que tinha realizado um desejo de seu melhor amigo depois de sua morte.
 Mais tarde, ocorreu um evento no calçadão, onde o prefeito Ricardo Gavião homenageou a Camila e dirigiu algumas palavras a todos, expressando sua gratidão aos colegas que contribuíram para a situação.
-#### JOGABILIDADE
-- 
-#### AMBIENTAÇÃO
-- 
+
+APENAS UMA CUT SCENE!
 ![fase5](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-5.jpeg?raw=true)
