@@ -5,6 +5,6 @@
 <a href="https://youtu.be/t6rnwkknWbk">Vídeo execução da cena</a>
 
 ## Objetivo da cena
-O principal objetivo foi introduzir a Larissa a investigar sobre a morte de seu melhor amigo.
+O principal objetivo é introduzir a Larissa a investigar sobre a morte de seu melhor amigo.
 
 ## Mecânicas e objetos utilizados
