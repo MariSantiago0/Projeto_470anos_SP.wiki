@@ -17,7 +17,7 @@ Após o jogador perder, irá aparecer uma tela com o botão de reiniciar o jogo.
 ```
 public void TrocarCenaReiniciar()
  {
-     // mudar a cena para a cena fase1
+     // muda a cena para a cena fase1
      SceneManager.LoadScene("parte1");
  } 
 ```
