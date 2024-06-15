@@ -68,37 +68,38 @@ public class Movimentação : MonoBehaviour
     private float gravidade = 9.8f;
     private float velocidadeVertical = 0f;
 
-    // Start é chamado antes da atualização do primeiro frame
+    
     void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
         controller = GetComponent<CharacterController>();
     }
 
-    // Update é chamado uma vez por frame
+    
     void Update()
     {
-        // Movimentação
+        
         moveDirection = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical")) * velocidade;
         moveDirection = transform.TransformDirection(moveDirection);
 
-        // Gravidade
+        
         if (controller.isGrounded)
         {
-            velocidadeVertical = -gravidade * Time.deltaTime; // Aplica uma pequena gravidade para manter o personagem no chão
+            velocidadeVertical = -gravidade * Time.deltaTime; 
         }
         else
         {
-            velocidadeVertical -= gravidade * Time.deltaTime; // Aplica a gravidade
+            velocidadeVertical -= gravidade * Time.deltaTime; 
         }
 
         moveDirection.y = velocidadeVertical;
 
         controller.Move(moveDirection * Time.deltaTime);
 
-        // Rotação
+        
         transform.Rotate(0, Input.GetAxis("Horizontal") * rotationSpeed * Time.deltaTime, 0);
     }
 }
+
 ```
 
