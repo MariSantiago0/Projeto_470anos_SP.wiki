@@ -35,7 +35,7 @@ public class Muda : MonoBehaviour
 
 }
 ```
-  -Voltar da tela final para o inicio
+  - Voltar da tela final para o inicio
 ```
 public class MenuPrincipal : MonoBehaviour
 {
@@ -56,7 +56,7 @@ public class MenuPrincipal : MonoBehaviour
     }
 }
 ```
--Movimentação do personagem
+- Movimentação do personagem
 ```
 public class Movimentação : MonoBehaviour
 {
