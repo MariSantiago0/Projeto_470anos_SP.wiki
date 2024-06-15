@@ -6,7 +6,7 @@ https://youtu.be/cURh5AMD2hw
 O objetivo da cena é fazer com que a larissa chegue consiga pegar o livro de seu falecido amigo na delegacia e assim acabar o jogo.
 # Mecanicas e Objetos ultilizados
 ## Obejetos (Asssets Unity)
-### Ultilizei diversos assets da asset stores, mas os principais foram esses três<p>
+Ultilizei diversos assets da asset stores, mas os principais foram esses três<p>
 ### Para as ruas e cenarios do lado de fora
 ![ruas](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/128262640/6742a2b8-9bbc-4972-80e2-edb848ccf675)
 ### Os personagens animais
