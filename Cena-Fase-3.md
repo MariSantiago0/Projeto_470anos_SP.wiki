@@ -151,7 +151,7 @@ _Dialogo do Jogador com a suspeita._
 
 
 ## Cenário
-<p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro de: para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador. Construimos um Teatro grande o suficiente para o jogador pudesse exploralo da melhor forma possível.</p>
+<p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro da Av.Paulista para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador. Construimos um Teatro grande o suficiente para o jogador pudesse exploralo da melhor forma possível.</p>
 
 ![Teatro3](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/127548240/e70718e4-e62a-4a20-9e4e-6ad7badea4ee)
 
