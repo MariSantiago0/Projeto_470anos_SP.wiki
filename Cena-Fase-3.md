@@ -141,6 +141,15 @@ public Animator transicaoFalas;
 
 <p>A captura das rãs acontece quando o personagem entra na área de colisão de alguma e aperta a tecla "E". Se não for a correta, aparece um dialogo dizendo que não é a criminosa, mas se for a correta, terá um grande dialogo e finaliza com o objetivo de sair do teatro.</p>
 
+![Dialogo1](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/127548240/80e0c406-ecc0-4cd1-a0f3-df00c6af1488)
+
+_Dialogo do funcionário com o jogador._
+
+![Dialogo3](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/127548240/5c6f33d0-6299-4003-bb4a-0f383ee4acaa)
+
+_Dialogo do Jogador com a suspeita._
+
+
 ## Cenário
 <p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro de: para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador. Construimos um Teatro grande o suficiente para o jogador pudesse exploralo da melhor forma possível.</p>
 
