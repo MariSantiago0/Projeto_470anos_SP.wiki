@@ -82,6 +82,65 @@ if(!emAreaDeFala){
 
 <p>A rotação acontece ao utilizar as teclas "A" E "D", permitndo que o personagem vire para a direita e esquerda (horizontalmente).</p>
 
+### Diálogos
+```C#
+private string[] dialogo = {
+        "Boa tarde! seja bem vinda ao teatro municipal de São Paulo...",
+        "Boa tarde! Me chamo Larissa e estou em busca de uma rã criminosa, viu alguma por aqui?",
+        "Hoje vi diversas rãs diferentes entrando no teatro, uma em específico está soltando gosmas verdes por aí.",
+        "Essa mesmo que estou atrás! Irei procurar pelo teatro.",
+        "Ok, boa sorte!"
+    };
+```
+
+<p>Primeiro é necessário atribuir as frases que serão utilizadas dentro de uma lista, todas separadas por ",".</p>
+
+```C#
+public Animator transicaoFalas;
+    public Animator transicaoAten;
+    public Animator transicaoLari;
+
+    private Animator[] animarElementos;
+
+    void Start()
+    {
+        animarElementos = new Animator[] { transicaoAten, transicaoLari, transicaoAten, transicaoLari, transicaoAten };
+    }
+```
+
+<p>Para as falas do diálogo aparecerem e sumirem de maneira mais fluída, foram utilizadas animações para diferentes elementos, que são as falas gerais, a imagem de quem ta falando e o seu nome.</p> 
+
+```C#
+ IEnumerator ExibirDialogo()
+    {
+        for (int i = 0; i < dialogo.Length; i++)
+        {
+            falas.text = dialogo[i];
+            transicaoFalas.SetInteger("transition", 1);
+            animarElementos[i].SetInteger("transition", 1);
+
+            yield return new WaitForSeconds(2f); // Tempo para exibir a fala
+
+            yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space)); // Espera até que o jogador pressione a tecla Espaço
+
+            transicaoFalas.SetInteger("transition", 2);
+            animarElementos[i].SetInteger("transition", 2);
+
+            yield return new WaitForSeconds(1f); // Tempo para transição entre as falas
+        }
+
+        ElementosFalas.SetActive(false);
+        gameObject.SetActive(false);
+        inicioDialogo = false;
+        tempoIniciarFala = 0f;
+        movimentoPerso.emAreaDeFala = false;
+    }
+```
+
+<p>Tudo foi organizado dentro de um IEnumerator para que as falas tenham um tempo certo de entrada e de saída. O tempo é controlado pelo código "yield return new WaitForSeconds()".</p>
+
+<p>A captura das rãs acontece quando o personagem entra na área de colisão de alguma e aperta a tecla "E". Se não for a correta, aparece um dialogo dizendo que não é a criminosa, mas se for a correta, terá um grande dialogo e finaliza com o objetivo de sair do teatro.</p>
+
 ## Cenário
 <p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro de: para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador</p>
 
