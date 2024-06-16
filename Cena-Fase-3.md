@@ -144,5 +144,5 @@ public Animator transicaoFalas;
 ## Cenário
 <p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro de: para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador</p>
 
-<img src="img/Teatro3">
+<img src="img/Teatro3.jpg">
 
