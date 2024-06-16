@@ -81,3 +81,9 @@ if(!emAreaDeFala){
 ```
 
 <p>A rotação acontece ao utilizar as teclas "A" E "D", permitndo que o personagem vire para a direita e esquerda (horizontalmente).</p>
+
+## Cenário
+<p>Por conta da cena se passar dentro de um Teatro, utlizamos de algumas referências locais, como o Teatro de: para o melhor desenvolvimento da fase, e para a melhor representação de um cenário Brasileiro, assim, desenvolvemos o cenário com base no objetivo que a cena traria ao personagem e a gameplay imersiva do jogador</p>
+
+<img src="img/Teatro3">
+
