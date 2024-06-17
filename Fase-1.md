@@ -1,5 +1,5 @@
 # Desenvolvimento Fase 3 no Unity
-<p>Cena feita por Gustavo Rocillo e Mariana Santiago 3°Jogos Digitais</p>
+<p>Cena feita por Gustavo Henrique e Mariana Santiago 3°Jogos Digitais</p>
 
 ## Vídeo da execução do projeto
 <a href="https://youtu.be/t6rnwkknWbk">Vídeo execução da cena</a>
@@ -365,7 +365,7 @@ void OnButtonClicked(int buttonNumber)
 
 
 ### Objetos 
- - Modelados pelo Gustavo Rocillo
+ - Modelados pelo Gustavo Henrique
 
 #### Screenshots
 ![caminho](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/caminho.jpg)
