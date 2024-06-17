@@ -365,7 +365,12 @@ void OnButtonClicked(int buttonNumber)
 ```
 
 
-### Objetos (Assets do Unity)
- - 
+### Objetos 
+ - Modelados pelo Gustavo Rocillo
+
+#### Screenshots
+![caminho](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/caminho.jpg)
+![beco](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/beco.jpg)
+![escritorio](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/escritorio.jpg)
 
 
