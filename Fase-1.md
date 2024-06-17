@@ -10,7 +10,6 @@ O principal objetivo é introduzir a Larissa a investigar sobre a morte de seu m
 ## Mecânicas e objetos utilizados
 
 ### Mecânicas 
- - HUD de Menu para Começar o Jogo
  - HUD para Reiniciar o Jogo
 
 Após o jogador perder, irá aparecer uma tela com o botão de reiniciar o jogo.
