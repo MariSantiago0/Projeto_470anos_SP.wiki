@@ -12,7 +12,12 @@ Chegando ao local, Larissa se depara com um sistema de segurança para a entrada
 #### AMBIENTAÇÃO
 - Essa parte do jogo é bem corrida e serve como uma introdução para o jogador. Não é um cenário muito dark, mas sim leve e espontâneo.
 
-![fase1](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-1.jpeg?raw=true)
+
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-1.jpeg?raw=true" alt="Fase1Desenhada" width="500">
+<br>
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1.png" alt="Fase1Modelagem1" width="500" height="300">
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1.1.png" alt="Fase1Modelagem2" width="500"  height="300">
+
 
 ## FASE 2: RODOVIÁRIA DE OSASCO
 - Ao chegar ao terminal rodoviário para pegar o transporte, Larissa percebe que não possui dinheiro nem seu bilhete para a condução. E sem tempo a perder, ela decide passar pela catraca em modo furtivo, na esperança de não ser detectada pelos guardas. No entanto, um policial (Bagre Africano) a avista e ela é forçada a fugir, utilizando os obstáculos e objetos do terminal para despistar seus perseguidores e alcançar o trem antes que ele parta.
@@ -24,7 +29,12 @@ Chegando ao local, Larissa se depara com um sistema de segurança para a entrada
 -  A ambientação é sombria, contendo diversas cores mortas que remetem os terminais em cidades, com uma combinação de luzes e escuridão. O som ambiente inclui o ruído dos trens, vozes distantes e sons de passos nos corredores. A música é tensa, com batidas baixas e sons de suspense que aumentam à medida que o personagem se aproxima de um guarda.
  Esses fatores acabam criando um sentimento de tensão nos jogadores.
 
-![fase2](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-2.jpeg?raw=true)
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-2.jpeg?raw=true" alt="Fase1Desenhada" width="500">
+<br>
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase2.png" alt="Fase2Modelagem1" width="500" height="300">
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase2.1.png" alt="Fase2Modelagem2" width="500"  height="300">
+
+
 
 ## FASE 3: TEATRO DE SÃO PAULO
 -  No Teatro, Larissa sabe que precisa encontrar Jade, mas enfrenta um novo desafio: há cinco rãs idênticas no palco, a fazendo ela se sentir confusa . Apenas uma delas é Jade, a verdadeira, e deixa um rastro de muco, como pista. Ao capturar todas as rãs, Larissa se depara com uma encruzilhada — qual delas é Jade? Coincidentemente, seu amigo Kleber (Garça) chega e oferece ajuda, usando seu poder especial para identificar o rastro de muco, e felizmente identificam a Jade.
@@ -37,7 +47,11 @@ Após a identificação da verdadeira Jade, Larissa a questiona sobre o dia da m
 #### AMBIENTAÇÃO
 -  O cenário tem cores vivas e coloridas demonstrando um teatro. O som ambiente será um instrumental.
 
-![fase3](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-3.jpeg?raw=true)
+
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-3.jpeg?raw=true" alt="Fase3Desenhada" width="500">
+<br>
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase3.png" alt="Fase3Modelagem1" width="500" height="300">
+
 
 ## FASE 4: MUSEU DO IPIRANGA
 - No museu, Jade leva Larissa para uma sala e fala que precisa ir ao banheiro urgentemente, e após fechar a porta a tranca. E deixa a Larissa com mais um desafio de como sair daquela sala. Desafiada a encontrar todas as espadas da estátua de Dom Pedro I, e percebe que precisa pegar todas para que a porta se abra. Com o recolhimento resolvido, Larissa aflita segue explorando o museu na intenção de reencontrar Jade e a encontra conversando em segredo com Bruna (Cobra Falsa Coral), uma figura até então desconhecida.
@@ -53,11 +67,15 @@ Larissa começa a busca pelas espadas, após recolher todas ela entra em combate
 A música é calma, ajudando os jogadores a se concentrarem no puzzle.
 A fase seria meio vazia, mas com muito conteúdo com diversas pinturas, estátuas e objetos, cheios de história, espalhados pelas salas.
 
-![fase4](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-4.jpeg?raw=true)
+
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-4.jpeg?raw=true" alt="Fase4Desenhada" width="500">
+<br>
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase4.png" alt="Fase4Modelagem1" width="500" height="300">
 
 ## FASE 5: DELEGACIA (APENAS UMA CUT SCENE!)
 -  Na delegacia, Bruna, pressionada, revela ser a líder de uma organização criminosa chamada "Invertebrados". Jorge, investigando a morte de um familiar, estava perigosamente próximo de expor suas operações, o que levou Bruna a orquestrar seu assassinato. Após a confissão, Larissa recebe um caderno de Jorge em um saco ziplock. Dentro, há anotações detalhadas sobre sua investigação e, na última página, um lembrete escrito com pressa: "CONTAR TUDO PARA LARISSA E JOAQUIM". Esse último desejo de seu amigo traz um misto de alívio e tristeza a Larissa, sabendo que ela conseguiu cumprir parte de sua missão.
 Mais tarde, durante uma cerimônia pública, o prefeito Ricardo Gavião homenageia Jorge, um menino pobre que foi obrigado a se envolvia com o tráfico pois não conseguia trabalho para sustentar sua família, e diz tudo em um discurso emocionado, agradecendo a todos que ajudaram a desvendar o mistério. Larissa, embora ainda marcada pela perda, sente uma sensação de justiça ao ver a memória de Jorge ser respeitada.
 
-
-![fase5](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-5.jpeg?raw=true)
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-5.jpeg?raw=true" alt="Fase5Desenhada" width="500">
+<br>
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase5.png" alt="Fase5Modelagem1" width="500" height="300">
