@@ -1,5 +1,6 @@
 ## Sinopse Geral
-![logo](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/logo.png)
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/logoo.png" width="500">
+
 
 - Na Fase 1, Larissa investiga a morte de Jorge no Calçadão de Osasco, seguindo um rastro de muco de rã até um escritório, onde encontra um ingresso para o Teatro Municipal. Na Fase 2, na Rodoviária de Osasco, ela precisa pegar o trem sem bilhete e escapar da polícia. Na Fase 3, no Teatro de São Paulo, Larissa procura pela rã culpada, encontrando-a com a ajuda de um amigo. Na Fase 4, no Museu do Ipiranga, a rã revela um segredo crucial, levando a uma confrontação com sua amiga Bruna. Na Fase 5, na Delegacia, Larissa confronta Bruna, que confessa ter matado Jorge por ele querer sair da quadrilha invertebrados, desencadeando uma batalha entre as duas.
 
