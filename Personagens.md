@@ -22,6 +22,14 @@
 
 # Personagens
 ## ESBOÇO
-![personagens](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/personagens.jpeg?raw=true)
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/personagens.jpeg?raw=true" alt="persoangensDesenhado" width="500">
+
+<br>
+
 ## DIGITAL 
-![digital](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/digital.png?raw=true)
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/digital.png?raw=true" alt="persoangensDigitalizado">
+
+<br>
+
+## MODELAGEM
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/personagensModelados.png" alt="persoangensModelagem" width="500">
