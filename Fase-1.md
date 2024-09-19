@@ -391,12 +391,9 @@ public class Senha : MonoBehaviour
 }
 ```
 
-### Objetos 
- - Modelados pelo Gustavo Henrique
-
 #### Screenshots
 ![cena crime](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-1.png)
 ![caminho](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-2.png)
 ![beco](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-3.png)
-
+![escritorio](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-4.png)
 
