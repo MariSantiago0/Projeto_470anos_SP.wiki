@@ -1,9 +1,6 @@
 # Desenvolvimento Fase 4 no Unity
 <p>Cena feita por Gustavo Henrique e Mariana Santiago 3°Jogos Digitais</p>
 
-## Vídeo da execução do projeto
-<a href="">Vídeo execução da cena</a>
-
 ## Objetivo da cena
 Investigar o Museu Ipiranga e descobrir quem está por trás do assassinato de Jorge.
 
