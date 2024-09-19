@@ -13,7 +13,7 @@ As movimentações dos policias foram feitas através de animações.
 
 ´´´
 
-void Start()
+    void Start()
     {
         if (enemySpotlight != null)
         {
