@@ -2,101 +2,16 @@
 Feita por Cauã Silva Moreira Santos e Nickolas Franco Garcia Lopes Avelino 3 jogos digitais.
 
 ## Objetivo da cena
-O objetivo da cena é fazer com que a larissa chegue consiga pegar o livro de seu falecido amigo na delegacia e assim acabar o jogo.
+É uma cena focada no dialogo, sendo a final do jogo. Nela temos que entrar na delegacia e iniciar uma conversa com uma das personagens, ao fim da conversa, uma cutscene de fim de jogo é iniciada.
 
-# Mecanicas e Objetos ultilizados
-## Objetos (Asssets Unity)
-Ultilizei diversos assets da asset stores, mas os principais foram esses três<p>
+# Mecânicas e Objetos utilizados
+Foram utilizadas as mecânicas de movimentação e dialogo, explicadas na pagina de scripts principais.
+A fase se inicia com o player tendo que entrar na delegacia, logo atrás vem um dos personagens seguindo ele, isso com o uso de navMesh que utiliza IA para o controle de personagens não jogáveis dentro de uma área indo para determinada direção (no caso é o player).
 
-   - Para as ruas e cenarios do lado de fora
-![ruas](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/128262640/6742a2b8-9bbc-4972-80e2-edb848ccf675)
-   - Os personagens animais
-![bichos](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/128262640/318024eb-b109-4cfb-9a2f-a1cac36aa81f)
-   - Lado de dentro da delegacia
-![office](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/128262640/a7a71a87-5217-4b5c-a7c4-5672a5fe3f66)
+Logo em seguida, acontecem os diálogos dentro da delegacia. Ao acabar, uma cutscene feita a partir de uma timeline se inicia.
 
-## Mecanicas
-  - Mudar entre os niveis da cena
-```
-public class Muda : MonoBehaviour
-{
+Modelagem feita por Cauã Silva Moreira Santos
 
-    public string ProximaFase;
-    void OnTriggerEnter(Collider collider)
-    {
-        if(collider.gameObject.tag=="Player")
-        {
-            SceneManager.LoadScene(ProximaFase);
-        }
-    }
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase5.png" alt="Fase5Modelagem1">
 
-}
-```
-  - Voltar da tela final para o inicio
-```
-public class MenuPrincipal : MonoBehaviour
-{
-
-    [SerializeField] private string nomeDoLevelDeJogo;
-    [SerializeField] private GameObject painelMenuInicial;
-    public void Jogar ()
-    {
-        SceneManager.LoadScene(nomeDoLevelDeJogo);
-    }
-
-
-
-     public void SairJogo ()
-    {
-        Debug.Log("Sair do Jogo");
-        Application.Quit();
-    }
-}
-```
-- Movimentação do personagem
-```
-public class Movimentação : MonoBehaviour
-{
-    private float velocidade = 5f;
-    private Vector3 moveDirection = Vector3.zero;
-    private CharacterController controller;
-
-    private float rotationSpeed = 150f;
-    private float gravidade = 9.8f;
-    private float velocidadeVertical = 0f;
-
-    
-    void Start()
-    {
-        Cursor.lockState = CursorLockMode.Locked;
-        controller = GetComponent<CharacterController>();
-    }
-
-    
-    void Update()
-    {
-        
-        moveDirection = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical")) * velocidade;
-        moveDirection = transform.TransformDirection(moveDirection);
-
-        
-        if (controller.isGrounded)
-        {
-            velocidadeVertical = -gravidade * Time.deltaTime; 
-        }
-        else
-        {
-            velocidadeVertical -= gravidade * Time.deltaTime; 
-        }
-
-        moveDirection.y = velocidadeVertical;
-
-        controller.Move(moveDirection * Time.deltaTime);
-
-        
-        transform.Rotate(0, Input.GetAxis("Horizontal") * rotationSpeed * Time.deltaTime, 0);
-    }
-}
-
-```
-
+![imgFase5Delegacia](https://github.com/user-attachments/assets/ac23f3b8-9e5f-4869-9b9e-f39e2f57c308)
