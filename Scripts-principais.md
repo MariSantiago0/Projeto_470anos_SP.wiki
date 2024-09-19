@@ -230,3 +230,28 @@ void Start()
     }
 
 ```
+
+## Script de transição
+É um código simples que mexe com o controle de animação de uma tela preta no canvas, responsável pela transição no inicio de todas as fases.
+
+```
+
+public GameObject tela;
+    public Animator telaTransicao;
+    
+    // Start is called before the first frame update
+    void Start()
+    {
+        AudioListener.volume = 1;
+        StartCoroutine(tempoTransicaoDaTela());
+    }
+
+    IEnumerator tempoTransicaoDaTela(){
+        telaTransicao.SetInteger("transition", 1);
+
+        yield return new WaitForSeconds(2f);
+
+        tela.SetActive(false);
+    }
+
+```
