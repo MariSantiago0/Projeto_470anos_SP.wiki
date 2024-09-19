@@ -51,6 +51,7 @@ Após a identificação da verdadeira Jade, Larissa a questiona sobre o dia da m
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-3.jpeg?raw=true" alt="Fase3Desenhada" width="500">
 <br>
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase3.png" alt="Fase3Modelagem1" width="500" height="300">
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/teatroCenario2.png" alt="Fase3Modelagem2" width="500" height="300">
 
 
 ## FASE 4: MUSEU DO IPIRANGA
@@ -71,6 +72,7 @@ A fase seria meio vazia, mas com muito conteúdo com diversas pinturas, estátua
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-4.jpeg?raw=true" alt="Fase4Desenhada" width="500">
 <br>
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase4.png" alt="Fase4Modelagem1" width="500" height="300">
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/museuCenario2.png" width="500" height="300">
 
 ## FASE 5: DELEGACIA (APENAS UMA CUT SCENE!)
 -  Na delegacia, Bruna, pressionada, revela ser a líder de uma organização criminosa chamada "Invertebrados". Jorge, investigando a morte de um familiar, estava perigosamente próximo de expor suas operações, o que levou Bruna a orquestrar seu assassinato. Após a confissão, Larissa recebe um caderno de Jorge em um saco ziplock. Dentro, há anotações detalhadas sobre sua investigação e, na última página, um lembrete escrito com pressa: "CONTAR TUDO PARA LARISSA E JOAQUIM". Esse último desejo de seu amigo traz um misto de alívio e tristeza a Larissa, sabendo que ela conseguiu cumprir parte de sua missão.
@@ -79,3 +81,4 @@ Mais tarde, durante uma cerimônia pública, o prefeito Ricardo Gavião homenage
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Fase-5.jpeg?raw=true" alt="Fase5Desenhada" width="500">
 <br>
 <img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase5.png" alt="Fase5Modelagem1" width="500" height="300">
+
