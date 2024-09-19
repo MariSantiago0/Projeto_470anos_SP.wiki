@@ -11,8 +11,6 @@ A mecânica principal da faze é a de visão e movimentação dos policiais. Ele
 
 As movimentações dos policias foram feitas através de animações.
 
-´´´
-
     void Start()
     {
         if (enemySpotlight != null)
@@ -69,8 +67,6 @@ As movimentações dos policias foram feitas através de animações.
         telaGameOver.SetActive(true);
         audios.SetActive(false);
     }
-
-´´´
 
 A área de visão se baseia em uma distância mínima do player para o policial, e do spotAngle atribuído no spotLight referente ao inimigo. Para impedir que ele veja o player atrás de objetos, utilizamos o linecast que liga uma linha entre o policial e o player com um parâmetro de layers bloqueadas, se ele tiver na área, mas está atrás de um objeto com essa layer, ele não é pego.
 
