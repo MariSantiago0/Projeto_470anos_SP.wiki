@@ -178,6 +178,9 @@ IEnumerator ExibirDialogo()
 ## Script de Pausar
 Esse script é responsável por pausar o jogo. Ao clicar com a tecla "Esc", abre uma tela, o cursor fica ativo e o Time.timeScale (código responsável pelo controle de tempo) se iguala a 0, tudo fica parado.
 Na tela que abre, possui os botões de retomar (despausa o jogo), reiniciar (volta a fase do começo) e voltar para o menu.
+
+![telaPause](https://github.com/user-attachments/assets/224e1784-d8e9-441b-84a0-29ca164abd37)
+
 Nela também tem uma opção de volume, que é manipulada através de um slider. O volume é modificado através de um código chamado AudioListener.volume, os valores dele são igualados aos valores do slider.
 
 ```C#
