@@ -7,20 +7,42 @@ O principal objetivo é introduzir a Larissa a investigar sobre a morte de seu m
 ## Mecânicas e objetos utilizados
 
 ### Mecânicas 
- - HUD para Reiniciar o Jogo
 
-Após o jogador perder, irá aparecer uma tela com o botão de reiniciar o jogo.
-```
-public void TrocarCenaReiniciar()
- {
-     // muda a cena para a cena fase1
-     SceneManager.LoadScene("parte1");
- } 
-```
+ - História Inicial
 
- - Colisores
+Código para a cutscene do inicio do jogo. 
+´´´
+public class HistoriaInicial : MonoBehaviour
+{
+    public GameObject telaTransicao;
+    // Start is called before the first frame update
+    void Start()
+    {
+        StartCoroutine(mudarCena());
+        Cursor.lockState = CursorLockMode.Locked;
+    }
 
-Verifica se o jogador bateu em algum objeto.
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    IEnumerator mudarCena(){
+        yield return new WaitForSeconds(10f);
+
+        telaTransicao.SetActive(true);
+        telaTransicao.GetComponent<Animator>().SetInteger("transition", 2);
+
+        yield return new WaitForSeconds(4f);
+
+        SceneManager.LoadScene("Fase1");
+    }
+}
+´´´
+ - Colisões
+
+Verifica se o jogador colidiu em algum objeto, para assim gerar um evento.
 
 ```
 public class Colisoes : MonoBehaviour
@@ -28,309 +50,279 @@ public class Colisoes : MonoBehaviour
 {
     public GameObject musica;
     public GameObject Bloqueio;
-    public GameObject mensagem;
     public float contaMuco = 0;
-    public TextMeshProUGUI  txtmucopego;
+    public Text txtmucopego;
     public GameObject mucopego;
+
+    public GameObject telaGameOver;
+    public GameObject Audios;
+
+    public GameObject AudioPessoas;
+
+    public GameObject telaTransicaoTeleporte;
+
+    public Transform entradaEscritorio;
+
+    public Pausar pauseJogo;
+
+    public string textoBlock;
 
     void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.tag == "Lari")
-        {
-            Destroy(collision.gameObject);
-            contaMuco ++;
-            txtmucopego.text="Muco pego: " + contaMuco;
+        if(collision.gameObject.tag == "Block"){
+            if (contaMuco < 10)
+            {
+                GetComponent<MovimentoPerso>().frasesTela.enabled = true;
+                GetComponent<MovimentoPerso>().frasesTela.text = textoBlock;
+            }
         }
+
         if (collision.gameObject.tag == "Pessoa")
         {
-            Cursor.lockState = CursorLockMode.None;
-                        Cursor.visible = true;
-            SceneManager.LoadScene("Perdeu");
+            Derrota();
         }
-          if (collision.gameObject.tag == "Block")
-        {
-           mensagem.SetActive(true);
-            Invoke("DestroyObject", 2f);
-        }
-        if (contaMuco == 10)
+
+        if (contaMuco >= 10)
         {
             Destroy(Bloqueio);
             mucopego.SetActive(false);
         }
-       if (collision.gameObject.tag == "Parte2")
-        {
-            SceneManager.LoadScene("escritorio");
-        }
-        
     }
-    void DestroyObject()
+
+    void OnCollisionExit(Collision collision)
     {
-       mensagem.SetActive(false);
+        if(collision.gameObject.tag == "Block"){
+            GetComponent<MovimentoPerso>().frasesTela.enabled = false;
+            GetComponent<MovimentoPerso>().frasesTela.text = ""; 
+        }
     }
-    void OnTriggerStay(Collider batidao)    
-{
-        if (batidao.gameObject.tag == "som")
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "Lari")
+        {
+            Destroy(other.gameObject);
+            contaMuco++;
+            txtmucopego.text = "Mucos pegos: " + contaMuco + "/10";
+        }
+
+        if (other.gameObject.tag == "musicas")
         {
             musica.SetActive(true);
         }
-    }
 
-  void OnTriggerExit(Collider batidao)    
-  {
-        musica.SetActive(false);
-    }
-
-    }
-```
-
- - Falas
-
-Falas individuais da protagonista.
-
-```
-public GameObject Sair;
-    public GameObject Prox;
-    public GameObject msgClick;
-    public GameObject[] mensagem; 
-    public int mensagemAtual = 0;
-    public GameObject falas;
-   
-    public void NextMessage()
-    {
-        if (mensagemAtual < mensagem.Length - 1)
+        if (other.gameObject.tag == "Parte2")
         {
-            mensagem[mensagemAtual].SetActive(false);
-
-            mensagemAtual++;
-
-            mensagem[mensagemAtual].SetActive(true);
+            StartCoroutine(teleportarEscritorio());
         }
     }
-    public void Update()
+
+    void OnTriggerExit(Collider other)    
     {
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        RaycastHit hit;
-
-        if (Physics.Raycast(ray, out hit))
+        if (other.gameObject.tag == "musicas")
         {
-            if (hit.collider.gameObject.tag == "crime")
-            {
-                msgClick.SetActive(true);
-            }
-             else
-            {
-                msgClick.SetActive(false);
-            }
-
-            if (Input.GetMouseButtonDown(0) && hit.collider.gameObject.tag == "crime" )
-        {
-            falas.SetActive(true);
-            Cursor.lockState = CursorLockMode.None;
-                        Cursor.visible = true; 
+            musica.SetActive(false);
         }
-        }
-        if (mensagemAtual == 2);
-        {
-        Sair.SetActive(true);
-        }   
     }
-   
-    public void FecharFala()
+
+    private void Derrota(){
+        pauseJogo.perdendo = true;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        telaGameOver.SetActive(true);
+        Audios.SetActive(false);
+        GetComponent<MovimentoPerso>().emAreaDeFala = true;
+    }
+
+    IEnumerator teleportarEscritorio()
     {
-        falas.SetActive(false);
-        Cursor.lockState = CursorLockMode.Locked;
+        telaTransicaoTeleporte.SetActive(true);
+        telaTransicaoTeleporte.GetComponent<Animator>().SetInteger("transition", 1);
+
+        yield return new WaitForSeconds(1f);
+
+        Vector3 posicaoPlayerEscritorio = entradaEscritorio.position;
+        transform.position = posicaoPlayerEscritorio;
+        GetComponent<MovimentoPerso>().enabled = false;
+        AudioPessoas.SetActive(false);
+
+        yield return new WaitForSeconds(1f);
+
+        telaTransicaoTeleporte.GetComponent<Animator>().SetInteger("transition", 2);
+
+        yield return new WaitForSeconds(0.5f);
+
+        GetComponent<MovimentoPerso>().enabled = true;
+
+        yield return new WaitForSeconds(0.5f);
+
+        telaTransicaoTeleporte.GetComponent<Animator>().SetInteger("transition", 0);
+        telaTransicaoTeleporte.SetActive(false);
     }
 
 }
 ```
 
- - Rotação do Mouse
+ - Ler Livro
 
-Rotaciona a visão de acordo com o mouse.
+Fala no final da frase que leva o jogador a segunda fase.
 
 ```
-public class MouseRotacao : MonoBehaviour
+public class LerLivro : MonoBehaviour
 {
-    public enum RotationAxes
-    {
-        MouseXAndY = 0,
-        MouseX = 1
-    }
-    //instancia o enum
-    public RotationAxes axes = RotationAxes.MouseXAndY;
-    //instancia os valores de rotação
-    public float sensitivityHor = 5.0f;
-    //minimo e máximos
-    public float minimumVert = -45.0f;
-    public float maximumVert = 45.0f;
-    //valor inicial
-    private float _rotationX = 0;
-    void Start()
-    {
-        //verifica se o componente existe
-        Rigidbody body = GetComponent<Rigidbody>();
-        if (body != null)
-            body.freezeRotation = true;
-    }
-    void Update()
-    {
-        if (axes == RotationAxes.MouseX)
-        {
-            transform.Rotate(0, Input.GetAxis("Mouse X") * sensitivityHor, 0);
-        }
-        {
-            float delta = Input.GetAxis("Mouse X") * sensitivityHor;
-            float rotationY = transform.localEulerAngles.y + delta;
-            transform.localEulerAngles = new Vector3(_rotationX, rotationY, 0);
-        }
-    }
-}
-```
- - Movimentação
+    public GameObject cameraEscritorio;
+    public GameObject Player;
+    public GameObject PlayerEscritorio;
 
-Código que move o personagem do jogador.
+    public Text frasesTeclas;
 
-```
-public class Movimento : MonoBehaviour
-{
-    Vector3 m;
+    public GameObject telaLivro;
+
+    public Transform posicaoLendo;
+
+    public GameObject ElementosFalas;
+    public Text falas;
+
+    public Animator transicaoFalas;
+    public Animator transicaoLari;
+
+    public GameObject telaTransicao;
+
+    public Pausar pauseJogo;
+
+    private bool lerLivro = false;
+    private bool livroAberto = false;
+    private bool impedirVariasFalas = false;
     // Start is called before the first frame update
     void Start()
     {
-        m.x = 0.0f;
-        m.y = 0.0f;
-        m.z = 0.0f;
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKey(KeyCode.S))
+        if (lerLivro && Input.GetKeyDown(KeyCode.F))
         {
-            m.x = 0.01f;
-            Movimento(m);
-            m.x = 0.0f;
+            StartCoroutine(telaIngresso());
+            lerLivro = false;
         }
-        if (Input.GetKey(KeyCode.W))
-        {
-            m.x = -0.01f;
-            Movimento(m);
-            m.x = 0.0f;
 
-        }
-        if (Input.GetKey(KeyCode.A))
+        if (livroAberto && !impedirVariasFalas && Input.GetKeyDown(KeyCode.F))
         {
-            m.z = -0.01f;
-            Movimento(m);
-            m.z = 0.0f;
-        }
-        if (Input.GetKey(KeyCode.D))
-        {
-            m.z = 0.01f;
-            Movimento(m);
-        }
-        if (Input.GetKey(KeyCode.Space))
-        {
-            m.y = 0.025f;
-            Movimento(m);
-            m.y = 0.0f;
-        }
-        void Movimento(Vector3 m)
-        {
-            transform.Translate(m);
+            StartCoroutine(fimDaFase());
+            impedirVariasFalas = true;
         }
     }
-}
-```
- - Raycast para Senha
+    
+    IEnumerator fimDaFase(){
+        ElementosFalas.SetActive(true);
+        telaLivro.SetActive(false);
+        pauseJogo.perdendo = true;
 
-Verifica se o jogador chegou perto do aparelho de senha e do livro.
-``` 
-public class Raycast : MonoBehaviour
-{
-    public GameObject msgClick;
-    public GameObject msgLivro;
-    public GameObject painelSenha;
-    public GameObject camera1;
-    public GameObject camera2; 
-    public GameObject anotacao;
-    
-    
-    void Update()
+        yield return new WaitForSeconds(1f);
+
+        falas.enabled = true;
+        falas.text = "Seja lá quem estiver espalhando esses mucos, foi para o teatro municipal.";
+        transicaoFalas.SetInteger("transition", 1);
+        transicaoLari.SetInteger("transition", 1);
+
+        yield return new WaitForSeconds(2f); // Tempo para exibir a fala
+
+        yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space)); // Espera até que o jogador pressione a tecla Espaço
+
+        transicaoFalas.SetInteger("transition", 2);
+        transicaoLari.SetInteger("transition", 2);
+
+        yield return new WaitForSeconds(1f); // Tempo para transição entre as falas
+
+        ElementosFalas.SetActive(false);
+
+        yield return new WaitForSeconds(1f);
+
+        telaTransicao.SetActive(true);
+        telaTransicao.GetComponent<Animator>().SetInteger("transition", 2);
+
+        yield return new WaitForSeconds(2f);
+
+        AudioListener.volume = 0;
+
+        yield return new WaitForSeconds(5f);
+
+        SceneManager.LoadScene("Fase2");
+    }
+
+    IEnumerator telaIngresso(){
+        Player.SetActive(false);
+        PlayerEscritorio.SetActive(true);
+        cameraEscritorio.SetActive(true);
+        telaLivro.SetActive(true);
+        frasesTeclas.enabled = false;
+        frasesTeclas.text = "";
+
+        yield return new WaitForSeconds(1f);
+
+        livroAberto = true;
+    }
+
+    void OnTriggerEnter(Collider other)
     {
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        RaycastHit hit;
+        if (other.gameObject.CompareTag("Player"))
+        {
+            frasesTeclas.enabled = true;
+            frasesTeclas.text = "Aperte \"F\" para ler";
+            lerLivro = true;
+        }    
+    }
 
-        if (Physics.Raycast(ray, out hit))
+    void OnTriggerExit(Collider other)
+    {
+        if (other.gameObject.CompareTag("Player"))
         {
-            if (hit.collider.gameObject.tag == "senha")
-            {
-                msgClick.SetActive(true);
-            }
-            else
-            {
-                msgClick.SetActive(false);
-            }
-            if (hit.collider.gameObject.tag == "livro")
-            {
-                msgLivro.SetActive(true);
-            }
-            else
-            {
-                msgLivro.SetActive(false);
-            }
-            if (Input.GetMouseButtonDown(0) && hit.collider.gameObject.tag == "livro")
-            {
-                
-                anotacao.SetActive(true);
-                camera1.SetActive(false);
-                camera2.SetActive(true);
-                msgLivro.SetActive(false);
-            }
-            else {
-                anotacao.SetActive(false);
-                camera1.SetActive(true);
-                camera2.SetActive(false);
-            }
+            frasesTeclas.enabled = false;
+            frasesTeclas.text = "";
+            lerLivro = false;
         }
-        else
-        {
-            msgClick.SetActive(false);
-        }
-
-        if (Input.GetMouseButtonDown(0) && hit.collider.gameObject.tag == "senha" )
-        {
-            painelSenha.SetActive(true);
-            Cursor.lockState = CursorLockMode.None;
-                        Cursor.visible = true;        
-        }
-        
     }
 }
 ```
 
- - Inserir a Senha
+ - Senha
 
-Verifica se a senha inserida foi a determinada, com as opções de sair, escrever e verificar.
+Para fazer um painel de senha funcional.
 
 ```
 public class Senha : MonoBehaviour
 {
     public Button[] buttons; 
     public GameObject painelSenha;
-     private string password = "231"; 
+    private string password = "231"; 
     private string input = ""; 
     public GameObject win;
     public GameObject lose;
     public GameObject porta;
 
-    void Sair()
+    public Text frasesTeclas;
+
+    private bool abrirTelaSenha;
+    private bool telaAberta;
+
+    public void Sair()
     {
+        input = "";
         painelSenha.SetActive(false);
+        telaAberta = false;
         Cursor.lockState = CursorLockMode.Locked;
         win.SetActive(false);
         lose.SetActive(false);
     }
+    public void Reiniciar()
+    {
+        input = "";
+        win.SetActive(false);
+        lose.SetActive(false);
+    }
+
     void Start()
     {
         for (int i = 0; i < buttons.Length; i++)
@@ -339,7 +331,24 @@ public class Senha : MonoBehaviour
             buttons[i].onClick.AddListener(() => OnButtonClicked(buttonNumber));
         }
     }
-void OnButtonClicked(int buttonNumber)
+
+    void Update()
+    {
+        if(telaAberta){
+            Cursor.lockState = CursorLockMode.None;
+        }
+
+        if (abrirTelaSenha)
+        {
+            if (Input.GetKeyDown(KeyCode.F))
+            {
+                painelSenha.SetActive(true);
+                telaAberta = true;
+            }
+        }
+    }
+
+    void OnButtonClicked(int buttonNumber)
     {
         input += buttonNumber.ToString();
 
@@ -354,12 +363,30 @@ void OnButtonClicked(int buttonNumber)
             {
                 lose.SetActive(true);
             }
-            input = "";
+        }
+    }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "Player")
+        {
+            frasesTeclas.enabled = true;
+            frasesTeclas.text = "Aperte \"F\" para digitar a senha";
+            abrirTelaSenha = true;
+        }
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        if (other.gameObject.tag == "Player")
+        {
+            frasesTeclas.enabled = false;
+            frasesTeclas.text = "";
+            abrirTelaSenha = false;
         }
     }
 }
 ```
-
 
 ### Objetos 
  - Modelados pelo Gustavo Henrique
