@@ -6,7 +6,7 @@ Nele é controlado os valores da posição (utilizando character controller) e r
 
 ### Movimentação
 
-```
+```C#
 
 private void Movimentacao(){
         if(!emAreaDeFala){ // Faz com que o personagem nao se mova em areas de dialogo
@@ -74,7 +74,7 @@ O personagem se move na direção que a camera é apontada.
 
 ### Rotação
 
- ```
+```C#
 
 private void Rotacao(){
         // Rotaciona o personagem 100% para a direcao da tecla apertada
@@ -95,7 +95,7 @@ A rotação acontece com o movimento do mouse, onde move a camera do personagem 
 
 ### Gravidade
 
-```
+```C#
 
 private void Gravidade(){
         if (controller.isGrounded) // Verifica se o personagem esta no chao
@@ -140,14 +140,14 @@ O player não consegue se mover ao estar em um dialogo.
 
 ### Código
 
-```
+```C#
 public string[] dialogo;
 public Animator[] animarElementos;
 
 ```
 Declaração das listas públicas que foram alteradas no editor da unity.
 
-```
+```C#
 IEnumerator ExibirDialogo()
     {
         for (int i = 0; i < dialogo.Length; i++)
@@ -180,7 +180,7 @@ Esse script é responsável por pausar o jogo. Ao clicar com a tecla "Esc", abre
 Na tela que abre, possui os botões de retomar (despausa o jogo), reiniciar (volta a fase do começo) e voltar para o menu.
 Nela também tem uma opção de volume, que é manipulada através de um slider. O volume é modificado através de um código chamado AudioListener.volume, os valores dele são igualados aos valores do slider.
 
-```
+```C#
 
 void Start()
     {
@@ -234,7 +234,7 @@ void Start()
 ## Script de transição
 É um código simples que mexe com o controle de animação de uma tela preta no canvas, responsável pela transição no inicio de todas as fases.
 
-```
+```C#
 
 public GameObject tela;
     public Animator telaTransicao;
