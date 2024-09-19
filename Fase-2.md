@@ -1,14 +1,81 @@
 # Desenvolvimento Fase 2 no Unity
-<p>Cena feita por Cauã Silva Moreira Santos e Davi dos Santos Nascimento 3°Jogos Digitais</p>
+Cena feita por Cauã Silva Moreira Santos e Davi dos Santos Nascimento 3°Jogos Digitais
 
 ## Objetivo da cena
-<p>Nesta fase o jogador terá que percorrer pela estação, fugindo dos guardas que estão a sua procura, pois o personagem principal desta narrativa não possui um bilhete para passagem, asssim o objetivo do nosso jogador é entrar no trem antes que seja pego.</p>
+Nela o player tem que passar no modo furtivo, sem ser visto pelos policiais que estão espalhados pelo cenário. Porque na narrativa, o personagem esta sem o bilhete, mas precisa pegar o trem.
 
 ## Mecânicas e objetos utilizados
-<p>A cena possui mecânicas de movimentação, rotação, diálogos e de captura, além disso o cenário é composto por diversos elementos 3D que ajudam a identificar a região onde a fase se passa "Barra Funda" e na melhor imerssão do jogador na história.</p>
+A mecânica principal da faze é a de visão e movimentação dos policiais. Eles possuem um spot light com uma cor verde e área especifica, se o player entrar nessa área, a luz fica vermelha e ele é pego, aparecendo a tela de derrota. Nessa tela tem os botões de reiniciar (inicia fase do começo) e voltar menu.
+
+![telaDerrotaFase2](https://github.com/user-attachments/assets/7b1f16e5-08de-4b1c-bd77-7e8b718bdbeb)
+
+As movimentações dos policias foram feitas através de animações.
+
+´´´
+
+void Start()
+    {
+        if (enemySpotlight != null)
+        {
+            enemySpotlight.color = originalColor;
+        }
+    }
+
+    void Update()
+    {
+        // Verifica se o jogador está dentro do alcance da visão do inimigo
+        if (PlayerNaArea())
+        {
+            StartCoroutine(Derrota());
+            // Muda a cor do Spot Light para vermelho
+            enemySpotlight.color = alertColor;
+        }
+        else
+        {
+            // Volta a cor original do Spot Light
+            enemySpotlight.color = originalColor;
+        }
+    }
+
+    bool PlayerNaArea()
+    {
+         // Calcula a direção do inimigo para o jogador
+        Vector3 directionToPlayer = player.GetComponent<Transform>().position - transform.position;
+
+        // Verifica se o jogador está dentro do cone de visão do Spot Light
+        float angleToPlayer = Vector3.Angle(transform.forward, directionToPlayer);
+
+        if (angleToPlayer < enemySpotlight.spotAngle / 2 && directionToPlayer.magnitude <= detectionRange)
+        {
+            // Verifica se há algum objeto na linha de visão que está em uma layer que bloqueia a visão
+            if (!Physics.Linecast(transform.position, player.GetComponent<Transform>().position, LayersBloqueadas))
+            {
+                return true; // Retorna verdadeiro se não houver bloqueio
+            }
+        }
+
+        return false; // Retorna falso se o jogador estiver fora da visão ou bloqueado
+    }
+
+    IEnumerator Derrota(){
+        pauseJogo.perdendo = true;
+        alarmePolicia.SetActive(true);
+        player.GetComponent<MovimentoPerso>().emAreaDeFala = true;
+
+        yield return new WaitForSeconds(3f);
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        telaGameOver.SetActive(true);
+        audios.SetActive(false);
+    }
+
+´´´
+
+A área de visão se baseia em uma distância mínima do player para o policial, e do spotAngle atribuído no spotLight referente ao inimigo. Para impedir que ele veja o player atrás de objetos, utilizamos o linecast que liga uma linha entre o policial e o player com um parâmetro de layers bloqueadas, se ele tiver na área, mas está atrás de um objeto com essa layer, ele não é pego.
 
 ## Cenário
-Está cena se passa dentro da estação Barra Funda, por que a estação em si seja muito grande, resolvemos pegar algumas de suas características para implementa lás na cena, como seus pequenos comércios ao longo da estação, bilheteria, e outros, resolvemos criar uma estação mais compacta para a melhor experiencia do jogador.
+Está cena se passa dentro da rodoviária de Osasco, por conta da estação em si ser muito grande, resolvemos pegar algumas de suas características para implementá-las na cena, como seus pequenos comércios ao longo da estação, bilheteria, e outros, resolvemos criar uma estação mais compacta para a melhor experiência do jogador.
 
 _imagem sendo feita_
 
