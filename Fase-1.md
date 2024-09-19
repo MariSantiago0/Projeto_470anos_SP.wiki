@@ -10,8 +10,10 @@ O principal objetivo é introduzir a Larissa a investigar sobre a morte de seu m
 
  - História Inicial
 
-Código para a cutscene do inicio do jogo. 
-´´´
+Código para a cutscene do inicio do jogo.
+ 
+```
+
 public class HistoriaInicial : MonoBehaviour
 {
     public GameObject telaTransicao;
@@ -39,7 +41,8 @@ public class HistoriaInicial : MonoBehaviour
         SceneManager.LoadScene("Fase1");
     }
 }
-´´´
+
+```
  - Colisões
 
 Verifica se o jogador colidiu em algum objeto, para assim gerar um evento.
@@ -392,8 +395,8 @@ public class Senha : MonoBehaviour
  - Modelados pelo Gustavo Henrique
 
 #### Screenshots
-![caminho](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/caminho.jpg)
-![beco](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/beco.jpg)
-![escritorio](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/escritorio.jpg)
+![cena crime](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-1.png)
+![caminho](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-2.png)
+![beco](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase1-3.png)
 
 
