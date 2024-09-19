@@ -11,6 +11,7 @@ A mecânica principal da faze é a de visão e movimentação dos policiais. Ele
 
 As movimentações dos policias foram feitas através de animações.
 
+```C#
     void Start()
     {
         if (enemySpotlight != null)
@@ -68,23 +69,21 @@ As movimentações dos policias foram feitas através de animações.
         audios.SetActive(false);
     }
 
+```
+
 A área de visão se baseia em uma distância mínima do player para o policial, e do spotAngle atribuído no spotLight referente ao inimigo. Para impedir que ele veja o player atrás de objetos, utilizamos o linecast que liga uma linha entre o policial e o player com um parâmetro de layers bloqueadas, se ele tiver na área, mas está atrás de um objeto com essa layer, ele não é pego.
 
 ## Cenário
 Está cena se passa dentro da rodoviária de Osasco, por conta da estação em si ser muito grande, resolvemos pegar algumas de suas características para implementá-las na cena, como seus pequenos comércios ao longo da estação, bilheteria, e outros, resolvemos criar uma estação mais compacta para a melhor experiência do jogador.
 
-_imagem sendo feita_
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase2.png" alt="Fase2Modelagem1" width="600">
 
 Quando iniciamos a fase, nos encontramos na parte de fora, onde fica o estacionamento e a rua, dando assim uma visão mais ampla do cenário.
 
-_imagem sendo feita_
+<img src="https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase2.1.png" alt="Fase2Modelagem2" width="600">
 
 Ao entrarmos, é possível ver uma bilheteria e uma pequena sala de espera ao canto, porém, na frente de nosso jogador, é nos apresentado as catracas que teremos que "burlar" para assim concluirmos nosso objetivo.
 
-_imagem sendo feita_
-
 Quando pulamos, é possível ver que diversos polícias estão em nossa volta, e para que n sejamos vistos, devemos desviar ao máximo da luz vermelha que eles emitem, assim escapamos de sermos pegos.
-
-_imagem sendo feita_
 
 Qaundo atravessamos a estação, nos deparamos com o trem em nossa frente, prestes a partir, onde devemos entrar para que a missão seja concluida.
