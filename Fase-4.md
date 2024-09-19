@@ -451,5 +451,5 @@ public class Inimigo : MonoBehaviour
 ### Prints da cena
 ![Museu](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/fase4.png)
 ![Sala Museu](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Museu-2.png)
-![Sala Jade](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Museu-3.png)
-![Corredor Bruna](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/Museu-4.png)
+![Sala Jade](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/museu-3.png)
+![Corredor Bruna](https://github.com/MariSantiago0/Projeto_470anos_SP/blob/main/img/museu-4.png)
