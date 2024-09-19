@@ -1,8 +1,5 @@
-# Desenvolvimento Fase 3 no Unity
+# Desenvolvimento Fase 1 no Unity
 <p>Cena feita por Gustavo Henrique e Mariana Santiago 3°Jogos Digitais</p>
-
-## Vídeo da execução do projeto
-<a href="https://youtu.be/t6rnwkknWbk">Vídeo execução da cena</a>
 
 ## Objetivo da cena
 O principal objetivo é introduzir a Larissa a investigar sobre a morte de seu melhor amigo.
