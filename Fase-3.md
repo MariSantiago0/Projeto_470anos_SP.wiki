@@ -9,11 +9,11 @@
 
 <p>A captura das rãs acontece quando o personagem entra na área de colisão de alguma e aperta a tecla "E". Se não for a correta, aparece um dialogo dizendo que não é a criminosa, mas se for a correta, terá um grande dialogo e finaliza com o objetivo de sair do teatro.</p>
 
-![Dialogo1](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/127548240/80e0c406-ecc0-4cd1-a0f3-df00c6af1488)
+![imgFalaAtendente](https://github.com/user-attachments/assets/4aaf0eda-0592-4c74-a5e6-1616f6fc35b0)
 
 _Dialogo do funcionário com o jogador._
 
-![Dialogo3](https://github.com/MariSantiago0/Projeto_470anos_SP/assets/127548240/5c6f33d0-6299-4003-bb4a-0f383ee4acaa)
+![dialogoRa](https://github.com/user-attachments/assets/eddfd44e-4c9a-4db4-85d6-7953759cd73f)
 
 _Dialogo do Jogador com a suspeita._
 
